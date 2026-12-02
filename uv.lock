@@ -83,7 +83,7 @@ wheels = [
 
 [[package]]
 name = "marzworkbench"
-version = "0.1.23"
+version = "0.1.24"
 source = { virtual = "." }
 
 [package.dev-dependencies]
