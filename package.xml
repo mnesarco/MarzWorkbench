@@ -4,25 +4,20 @@
   <description>Parametric Guitar design workbench</description>
   <version>0.1.24</version>
   <date>2026-12-01</date>
-  <author email="twitter: @mnesarco">Frank Martinez</author>
-  <maintainer email="twitter: @mnesarco">Frank Martinez</maintainer>
+  <author>Frank Martinez</author>
+  <maintainer email="mnesarco@gmail.com">Frank Martinez</maintainer>
   <license file="LICENSE-GPL">GPL-3.0-or-later</license>
   <license file="LICENSE-LGPL">LGPL-2.1-or-later</license>
   <url type="repository" branch="master">https://github.com/mnesarco/MarzWorkbench</url>
   <url type="documentation">https://github.com/mnesarco/MarzWorkbench/wiki</url>
-
+  <icon>Resources/icons/Marz.svg</icon>
+  <freecadmin>1.0.0</freecadmin>
   <content>
     <workbench>
-      <name>Marz Workbench</name>
       <classname>MarzWorkbench</classname>
-      <description>Parametric Guitar design workbench.</description>
-      <version>0.1.24</version>
       <subdirectory>./</subdirectory>
-      <icon>Resources/icons/Marz.svg</icon>
-      <freecadmin>1.0.0</freecadmin>
-      <depend>numpy</depend>
-      <tag>guitar</tag>
     </workbench>
   </content>
-
+  <depend type="python">numpy</depend>
+  <tag>guitar</tag>
 </package>
